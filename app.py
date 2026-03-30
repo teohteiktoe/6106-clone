@@ -18,5 +18,9 @@ def transferMoney():
 def despositMoney():
     return(render_template("depositMoney.html"))
 
+@app.route("/storeMsg",methods=["GET","POST"])
+def storeMsg():
+    return(render_template("storeMsg.html"))
+
 if __name__ == "__main__":
         app.run()
